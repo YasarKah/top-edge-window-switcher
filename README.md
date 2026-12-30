@@ -12,7 +12,9 @@ window.
 
 ## Install
 
-From source:
+**[Install from GNOME Extensions](https://extensions.gnome.org/extension/11187/top-edge-window-switcher/)** (recommended)
+
+Or from source:
 
 ```sh
 make install
