@@ -14,7 +14,9 @@ devam eder.
 
 ## Kurulum
 
-Kaynaktan:
+**[GNOME Extensions üzerinden kur](https://extensions.gnome.org/extension/11187/top-edge-window-switcher/)** (önerilen)
+
+Veya kaynaktan:
 
 ```sh
 make install
